@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 const Header = () => {
   return (
@@ -16,13 +17,13 @@ const Header = () => {
 
         {/* Navigation Buttons */}
         <div className="flex items-center space-x-3">
-          <button className="px-4 py-2 bg-cyan-500 text-white rounded-lg font-medium hover:bg-cyan-600 transition-colors flex items-center">
+          <Link href="#pricing" className="px-4 py-2 bg-cyan-500 text-white rounded-lg font-medium hover:bg-cyan-600 transition-colors flex items-center">
             <span className="mr-2">↓</span>
             Plans
-          </button>
-          <button className="px-4 py-2 bg-purple-600 text-white rounded-lg font-medium hover:bg-purple-700 transition-colors">
+          </Link>
+          <a href="https://jules.google/" target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-purple-600 text-white rounded-lg font-medium hover:bg-purple-700 transition-colors">
             Try Jules
-          </button>
+          </a>
         </div>
       </div>
     </header>

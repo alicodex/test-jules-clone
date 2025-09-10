@@ -2,7 +2,7 @@ import React from 'react';
 
 const PricingSection = () => {
   return (
-    <section className="py-32 px-6">
+    <section id="pricing" className="py-32 px-6">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
